@@ -1,0 +1,126 @@
+/* Xoá khoảng cách mặc định của trình duyệt */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Khung chính: rộng 1000px, nằm giữa màn hình */
+.container {
+    width: 1000px;
+    margin: 30px auto;
+    border: 1px solid #ccc;
+    padding: 20px;
+}
+
+/* ===== HEADER ===== */
+.header {
+    display: flex;                  /* xếp tiêu đề và menu nằm ngang */
+    justify-content: space-between; /* tiêu đề bên trái, menu bên phải */
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+.title {
+    font-size: 16px;
+    border-bottom: 2px solid #333; /* gạch chân dưới tiêu đề */
+}
+
+.menu {
+    display: flex;      /* các mục menu nằm ngang */
+    list-style: none;   /* bỏ dấu chấm đầu dòng */
+    gap: 20px;          /* khoảng cách giữa các mục */
+}
+
+.menu a {
+    text-decoration: none; /* bỏ gạch chân link */
+    color: #3b6ed8;
+    font-size: 13px;
+}
+
+/* ===== NỘI DUNG ===== */
+.content {
+    display: flex;  /* 2 sản phẩm + banner nằm ngang */
+    gap: 20px;
+}
+
+.product {
+    width: 200px;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover; /* ảnh không bị méo */
+}
+
+.name {
+    font-size: 13px;
+    margin: 10px 0;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.old-price {
+    font-size: 13px;
+    color: #888;
+}
+
+/* Nút đỏ dùng chung cho cả trang */
+button {
+    background-color: #e53935;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    font-size: 11px;
+    cursor: pointer;   /* hiện bàn tay khi rê chuột */
+    margin-top: 10px;
+    float: right;
+}
+
+/* ===== BANNER ===== */
+.banner {
+    flex: 1;            /* chiếm hết phần còn lại */
+    position: relative; /* để chữ nằm đè lên ảnh */
+}
+
+.banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banner-text {
+    position: absolute; /* đặt chữ đè lên ảnh */
+    top: 40%;
+    left: 40%;
+    text-align: center;
+    color: white;
+}
+
+.banner-text h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.banner-text button {
+    float: none;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    font-size: 11px;
+    color: #888;
+    margin-top: 20px;
+}
