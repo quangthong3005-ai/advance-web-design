@@ -1,0 +1,11 @@
+.square1, .square2 {
+  width: 35px;
+  height: 35px;
+  float: left;
+  border: 1px solid gray;
+  margin-left: 10px;
+  margin-bottom: 10px;
+}
+
+.square1 { background: silver; }
+.square2 { background: red; }

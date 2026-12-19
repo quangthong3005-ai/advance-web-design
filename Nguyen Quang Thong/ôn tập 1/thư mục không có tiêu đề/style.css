@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: navy;
+    color: red;
+    text-align: center;
+    font-size: 40px;
+    padding: 15px 0;
+}
+
+/* Khung ảnh căn giữa */
+.img {
+    width: 300px;
+    height: 300px;
+    margin: 80px auto;
+}
+
+.img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Thanh xanh dương, chữ đen */
+.thank {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 50px;
+  
+}
+button {
+    background-color: rgb(80, 160, 255);
+    color: black;
+    font-size: 30px;
+    padding: 10px 40px;
+    border: none;
+    border-radius: 8px
+}

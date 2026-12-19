@@ -1,0 +1,20 @@
+.container {
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 80px;
+}
+
+.container div {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    color: white;
+}
+
+.xanh { background-color: blue; }
+.do   { background-color: red; }
+.tim  { background-color: purple; }
+.vang { background-color: yellow; color: black; }
