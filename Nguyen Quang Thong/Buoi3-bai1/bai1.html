@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Buổi 3 - Bài 1</title>
+  <link rel="stylesheet" href="bai1.css">
+  <script src="bai1.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>BANG DIEM CUA EM</h1>
+
+    <div class="row">
+      <span>Semester1:</span>
+      <input type="text" id="text_1">
+    </div>
+
+    <div class="row">
+      <span>Semester2:</span>
+      <input type="text" id="text_2">
+    </div>
+
+    <div class="row">
+      <span>Year:</span>
+      <select id="select">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <span>Summarise:</span>
+      <input type="text" id="result" disabled>
+    </div>
+
+    <p id="display"></p>
+
+    <div class="buttons">
+      <input type="button" id="ok" value="OK" onclick="myFunction1()">
+      <input type="button" id="cancel" value="Cancel" onclick="myFunction2()">
+    </div>
+  </div>
+</body>
+</html>

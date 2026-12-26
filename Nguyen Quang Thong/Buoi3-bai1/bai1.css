@@ -1,0 +1,59 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Khung bao ngoài */
+.container {
+  width: 630px;
+  margin: 20px auto;
+  padding: 10px 35px;
+  background: darkgray;
+  border: 2px solid red;
+}
+
+h1 {
+  text-align: center;
+  color: royalblue;
+}
+
+/* Mỗi hàng: chữ bên trái, ô nhập bên phải */
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.row span {
+  width: 110px;
+}
+
+#text_1, #text_2, #result {
+  flex: 1;
+  padding: 5px;
+  font-size: 16px;
+}
+
+#select {
+  width: 70px;
+  padding: 3px;
+  font-size: 16px;
+  color: red;
+}
+
+/* Dòng xếp loại */
+#display {
+  height: 45px;
+  margin: 20px 0;
+  font-size: 30px;
+}
+
+/* 2 nút OK, Cancel */
+.buttons {
+  text-align: center;
+}
+
+#ok, #cancel {
+  margin: 0 30px;
+  padding: 5px 10px;
+  font-size: 16px;
+}

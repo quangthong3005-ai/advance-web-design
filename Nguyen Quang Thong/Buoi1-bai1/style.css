@@ -1,4 +1,3 @@
-/* Xoá khoảng cách mặc định của trình duyệt */
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +8,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Khung chính: rộng 1000px, nằm giữa màn hình */
 .container {
     width: 1000px;
     margin: 30px auto;
@@ -17,10 +15,9 @@ body {
     padding: 20px;
 }
 
-/* ===== HEADER ===== */
 .header {
-    display: flex;                  /* xếp tiêu đề và menu nằm ngang */
-    justify-content: space-between; /* tiêu đề bên trái, menu bên phải */
+    display: flex;
+    justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid #ccc;
     padding-bottom: 10px;
@@ -29,24 +26,23 @@ body {
 
 .title {
     font-size: 16px;
-    border-bottom: 2px solid #333; /* gạch chân dưới tiêu đề */
+    border-bottom: 2px solid #333;
 }
 
 .menu {
-    display: flex;      /* các mục menu nằm ngang */
-    list-style: none;   /* bỏ dấu chấm đầu dòng */
-    gap: 20px;          /* khoảng cách giữa các mục */
+    display: flex;
+    list-style: none;
+    gap: 20px;
 }
 
 .menu a {
-    text-decoration: none; /* bỏ gạch chân link */
+    text-decoration: none;
     color: #3b6ed8;
     font-size: 13px;
 }
 
-/* ===== NỘI DUNG ===== */
 .content {
-    display: flex;  /* 2 sản phẩm + banner nằm ngang */
+    display: flex;
     gap: 20px;
 }
 
@@ -57,7 +53,7 @@ body {
 .product img {
     width: 100%;
     height: 220px;
-    object-fit: cover; /* ảnh không bị méo */
+    object-fit: cover;
 }
 
 .name {
@@ -77,22 +73,20 @@ body {
     color: #888;
 }
 
-/* Nút đỏ dùng chung cho cả trang */
 button {
     background-color: #e53935;
     color: white;
     border: none;
     padding: 6px 12px;
     font-size: 11px;
-    cursor: pointer;   /* hiện bàn tay khi rê chuột */
+    cursor: pointer;
     margin-top: 10px;
     float: right;
 }
 
-/* ===== BANNER ===== */
 .banner {
-    flex: 1;            /* chiếm hết phần còn lại */
-    position: relative; /* để chữ nằm đè lên ảnh */
+    flex: 1;
+    position: relative;
 }
 
 .banner img {
@@ -102,23 +96,24 @@ button {
 }
 
 .banner-text {
-    position: absolute; /* đặt chữ đè lên ảnh */
+    position: absolute;
     top: 40%;
     left: 40%;
     text-align: center;
     color: white;
+    
 }
 
 .banner-text h3 {
     font-size: 24px;
     margin-bottom: 10px;
+    
 }
 
 .banner-text button {
     float: none;
 }
 
-/* ===== FOOTER ===== */
 .footer {
     font-size: 11px;
     color: #888;

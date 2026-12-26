@@ -1,0 +1,34 @@
+/* Khoảng cách trên/dưới cho mỗi khu vực sản phẩm */
+.section {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Tiêu đề khu vực */
+.section h1 {
+    margin-bottom: 20px;
+}
+
+/* Ảnh sản phẩm: cùng chiều cao, cắt vừa khung */
+.product-img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Giá sản phẩm */
+.product-price {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Căn giữa các thẻ sản phẩm trong hàng */
+#man,
+#women {
+    justify-content: center;
+}
+
+/* Căn giữa tiêu đề và nội dung trong thẻ */
+.section h1,
+.card-body {
+    text-align: center;
+}
